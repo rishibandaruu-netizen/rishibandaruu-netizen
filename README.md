@@ -6,7 +6,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1F4A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishi-bandaru-9aa6862a5)
 [![Gmail](https://img.shields.io/badge/Gmail-1E6FEB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishibandaruu@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0B1F4A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishibandaruu-netizen)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0B1F4A?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/DB93AShBA8/)
+[![GitHub](https://img.shields.io/badge/GitHub-1E6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishibandaruu-netizen)
 ![Profile views](https://komarev.com/ghpvc/?username=rishibandaruu-netizen&style=for-the-badge&color=0B1F4A)
 
 </div>
@@ -19,6 +20,7 @@
 - 💼 **Software Trainee (Python)** at **Valuemart**
 - 🌐 **Frontend Intern** at **Codex**
 - 🛠️ I build web applications and APIs with Python, Django, FastAPI and React.
+- 🧩 I practise data structures and algorithms on [LeetCode](https://leetcode.com/u/DB93AShBA8/).
 - 📫 Reach me at **rishibandaruu@gmail.com**
 
 ---
@@ -60,9 +62,11 @@
 
 | Project | Description |
 | --- | --- |
-| 🩺 **[voice-doctor-agent](https://github.com/rishibandaruu-netizen/voice-doctor-agent)** | Voice-based doctor agent project. |
-| 💼 **[mern-job-tracker](https://github.com/rishibandaruu-netizen/mern-job-tracker)** | Job application tracker built with the MERN stack. |
-| 🏢 **[Enterprise-Employee-Management-Portal](https://github.com/rishibandaruu-netizen/Enterprise-Employee-Management-Portal)** | Enterprise portal for employee management. |
+| 🩺 **[voice-doctor-agent](https://github.com/rishibandaruu-netizen/voice-doctor-agent)** | AI-powered voice doctor appointment assistant using Pipecat, Gemini and ElevenLabs. |
+| 💼 **[mern-job-tracker](https://github.com/rishibandaruu-netizen/mern-job-tracker)** | Full-stack MERN job application tracker with JWT authentication, CRUD, search and filters, and dashboard statistics (React, Express, MongoDB). |
+| 🏢 **[Enterprise-Employee-Management-Portal](https://github.com/rishibandaruu-netizen/Enterprise-Employee-Management-Portal)** | Flask and SQLite employee management system with admin login, employee CRUD, attendance, leave and payroll, Excel export and PDF reports. |
+| 🗄️ **[network-storage-cloud-system](https://github.com/rishibandaruu-netizen/network-storage-cloud-system)** | Dockerised Python network storage server and client with file upload and download, benchmarked with iperf3 and fio. |
+| 🎓 **[IITH-assignment](https://github.com/rishibandaruu-netizen/IITH-assignment)** | Meridian — website for a fictional cohort-based software craftsmanship academy, built with Next.js, TypeScript, React and Tailwind CSS. |
 
 ---
 
@@ -75,6 +79,26 @@
 
 </div>
 
+### 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=rishibandaruu-netizen&theme=tokyonight&background=0B1F4A&border=1E6FEB&stroke=1E6FEB&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=DBEAFE&dates=93C5FD" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## 🧩 LeetCode
+
+<div align="center">
+
+<a href="https://leetcode.com/u/DB93AShBA8/">
+  <img src="https://leetcard.jacoblin.cool/DB93AShBA8?theme=dark&font=Fira%20Code&ext=heatmap&animation=false" alt="LeetCode stats for DB93AShBA8" />
+</a>
+
+</div>
+
 ---
 
 ## 🤝 Connect With Me
@@ -83,6 +107,7 @@
 
 [![Email](https://img.shields.io/badge/rishibandaruu%40gmail.com-0B1F4A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishibandaruu@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Rishi%20Bandaru-1E6FEB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishi-bandaru-9aa6862a5)
+[![LeetCode](https://img.shields.io/badge/DB93AShBA8-0B1F4A?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/DB93AShBA8/)
 
 </div>
 
